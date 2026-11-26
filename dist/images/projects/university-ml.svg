@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <!-- Dashboard Panel -->
+  <rect x="160" y="78" width="480" height="244" rx="16" fill="#1e293b" fill-opacity="0.85" stroke="#6d28d9" stroke-width="1.5"/>
+  <rect x="184" y="102" width="140" height="12" rx="6" fill="#a78bfa"/>
+  <rect x="184" y="126" width="95" height="7" rx="3.5" fill="#64748b"/>
+  <!-- Analytics Bars -->
+  <rect x="200" y="235" width="32" height="58" rx="6" fill="#4f46e5"/>
+  <rect x="248" y="205" width="32" height="88" rx="6" fill="#6366f1"/>
+  <rect x="296" y="175" width="32" height="118" rx="6" fill="#8b5cf6"/>
+  <rect x="344" y="218" width="32" height="75" rx="6" fill="#a855f7"/>
+  <rect x="392" y="160" width="32" height="133" rx="6" fill="#c084fc"/>
+  <!-- Risk Alert Pill -->
+  <rect x="462" y="164" width="150" height="58" rx="12" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <circle cx="488" cy="193" r="10" fill="#a78bfa"/>
+  <rect x="508" y="182" width="82" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="508" y="196" width="58" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="462" y="236" width="150" height="56" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <rect x="480" y="254" width="96" height="7" rx="3.5" fill="#c4b5fd"/>
+  <rect x="480" y="268" width="68" height="6" rx="3" fill="#64748b"/>
+</svg>

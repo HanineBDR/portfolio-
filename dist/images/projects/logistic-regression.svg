@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="curve" x1="120" y1="300" x2="680" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <!-- Axes -->
+  <line x1="120" y1="310" x2="680" y2="310" stroke="#475569" stroke-width="2"/>
+  <line x1="120" y1="80" x2="120" y2="310" stroke="#475569" stroke-width="2"/>
+  <line x1="120" y1="195" x2="680" y2="195" stroke="#6d28d9" stroke-opacity="0.45" stroke-dasharray="6 6" stroke-width="1.5"/>
+  <!-- Sigmoid curve -->
+  <path d="M135 298 C275 296, 330 278, 400 195 C470 112, 525 94, 665 92" stroke="url(#curve)" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Data points Class 0 & Class 1 -->
+  <circle cx="180" cy="296" r="6" fill="#818cf8"/>
+  <circle cx="235" cy="294" r="6" fill="#818cf8"/>
+  <circle cx="290" cy="285" r="6" fill="#818cf8"/>
+  <circle cx="515" cy="106" r="6" fill="#f472b6"/>
+  <circle cx="575" cy="96" r="6" fill="#f472b6"/>
+  <circle cx="635" cy="94" r="6" fill="#f472b6"/>
+  <!-- Gradient descent step -->
+  <circle cx="400" cy="195" r="9" fill="#c4b5fd" stroke="#ffffff" stroke-width="2"/>
+</svg>

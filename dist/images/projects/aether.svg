@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="cube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <g stroke="#4338ca" stroke-opacity="0.3" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800"/>
+    <path d="M200 0V400M400 0V400M600 0V400"/>
+  </g>
+  <!-- AR Framing Brackets -->
+  <path d="M260 120h-30v30M540 120h30v30M260 280h-30v-30M540 280h30v-30" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+  <!-- 3D Isometric Cube -->
+  <polygon points="400,115 485,160 400,205 315,160" fill="#a78bfa" fill-opacity="0.35" stroke="#c4b5fd" stroke-width="2"/>
+  <polygon points="315,160 400,205 400,295 315,250" fill="#7c3aed" fill-opacity="0.4" stroke="#a78bfa" stroke-width="2"/>
+  <polygon points="485,160 400,205 400,295 485,250" fill="#4f46e5" fill-opacity="0.45" stroke="#818cf8" stroke-width="2"/>
+  <!-- Orbit ring -->
+  <ellipse cx="400" cy="205" rx="145" ry="42" transform="rotate(-14 400 205)" stroke="#c4b5fd" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <!-- AI Sparkles -->
+  <circle cx="585" cy="120" r="5" fill="#e9d5ff"/>
+  <circle cx="215" cy="260" r="4" fill="#a5b4fc"/>
+</svg>

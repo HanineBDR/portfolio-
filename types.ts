@@ -1,17 +1,59 @@
 import { LucideIcon } from 'lucide-react';
 
-export interface Skill {
-  name: string;
-  category: 'Languages' | 'Web' | 'Tools' | 'Core' | 'Design';
-  level: number; // 0 to 100
+export type SkillCategory =
+  | 'Languages'
+  | 'AI/ML & Data'
+  | 'Software Development'
+  | 'Databases'
+  | 'Tools & Other'
+  | 'Methods';
+
+export interface SkillGroup {
+  category: SkillCategory;
+  items: string[];
+}
+
+export interface Certification {
+  title: string;
+  issuer: string;
+}
+
+export interface SpokenLanguage {
+  language: string;
+  proficiency: string;
 }
 
 export interface Project {
   title: string;
+  period?: string;
+  role?: string;
+  badge?: string;
+  type: string;
   description: string;
+  highlights?: string[];
   technologies: string[];
   imageUrl: string;
-  type: string;
+  githubUrl?: string;
+  demoUrl?: string;
+  videoUrl?: string;
+  showActionPlaceholders?: boolean;
+}
+
+export interface ExperienceItem {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  details: string[];
+}
+
+export interface ProgrammeItem {
+  title: string;
+  organization: string;
+  period: string;
+  badge?: string;
+  verificationId?: string;
+  details: string[];
 }
 
 export interface EducationItem {
@@ -33,5 +75,4 @@ export interface ContactInfo {
   email: string;
   phone: string;
   address: string;
-  website: string;
 }
